@@ -49,28 +49,28 @@ The global SSL/TLS certificate market is estimated at **~$5.02 billion in 2026**
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   **Fast, multi-platform web server with automatic HTTPS by default**—automatically obtains, renews, and staples TLS certificates via ACME (Let's Encrypt / ZeroSSL) or internal PKI with zero configuration. **Best for**: teams wanting a production web server/reverse proxy with built-in zero-config TLS automation.
 
-- **[acme.sh](https://github.com/acmesh-official/acme.sh)** [![GitHub stars](https://img.shields.io/github/stars/acmesh-official/acme.sh?style=social&color=white)](https://github.com/acmesh-official/acme.sh/stargazers)  
+- **[acme.sh](https://github.com/acmesh-official/acme.sh)** [![GitHub_Stars](https://img.shields.io/github/stars/acmesh-official/acme.sh?style=social&color=white)](https://github.com/acmesh-official/acme.sh/stargazers)  
   **Pure Unix shell script ACME client**—zero dependencies (no Python/Go runtime needed), supports DNS-01 challenges across 150+ DNS providers, wildcard certificates, and cron-based auto-renewal. **Best for**: lightweight servers, containers, and environments needing DNS-01 automation without heavy dependencies.
 
-- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
+- **[HashiCorp Vault](https://github.com/hashicorp/vault)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/vault?style=social&color=white)](https://github.com/hashicorp/vault/stargazers)  
   **Secrets management & dynamic PKI engine**—acts as an internal Certificate Authority issuing short-lived X.509 certificates on demand with automated rotation and role-based access control. **Best for**: enterprises already using Vault for secrets that want dynamic, short-lived internal TLS certificates.
 
-- **[Certbot](https://github.com/certbot/certbot)** [![GitHub stars](https://img.shields.io/github/stars/certbot/certbot?style=social&color=white)](https://github.com/certbot/certbot/stargazers)  
+- **[Certbot](https://github.com/certbot/certbot)** [![GitHub_Stars](https://img.shields.io/github/stars/certbot/certbot?style=social&color=white)](https://github.com/certbot/certbot/stargazers)  
   **EFF's easy-to-use automatic ACME client**—fetches and deploys SSL/TLS certificates for web servers (Apache, Nginx, standalone). **Best for**: traditional web servers wanting Let's Encrypt certificates with minimal configuration.
 
-- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
+- **[cert-manager](https://github.com/cert-manager/cert-manager)** [![GitHub_Stars](https://img.shields.io/github/stars/cert-manager/cert-manager?style=social&color=white)](https://github.com/cert-manager/cert-manager/stargazers)  
   **Kubernetes-native certificate management controller**—automates certificate issuance and renewal from **Let's Encrypt, HashiCorp Vault, Venafi, or internal CAs**. **Best for**: Kubernetes teams wanting automated TLS certificate lifecycle without manual CSR handling.
 
-- **[lego](https://github.com/go-acme/lego)** [![GitHub stars](https://img.shields.io/github/stars/go-acme/lego?style=social&color=white)](https://github.com/go-acme/lego/stargazers)  
+- **[lego](https://github.com/go-acme/lego)** [![GitHub_Stars](https://img.shields.io/github/stars/go-acme/lego?style=social&color=white)](https://github.com/go-acme/lego/stargazers)  
   **Let's Encrypt client and ACME library written in Go**—supports HTTP-01, TLS-ALPN-01, and 100+ DNS-01 providers as both a CLI tool and an embeddable Go library. **Best for**: Go developers and DevOps teams needing a fast, single-binary ACME client or library.
 
-- **[step-ca (Smallstep)](https://github.com/smallstep/certificates)** [![GitHub stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
+- **[step-ca (Smallstep)](https://github.com/smallstep/certificates)** [![GitHub_Stars](https://img.shields.io/github/stars/smallstep/certificates?style=social&color=white)](https://github.com/smallstep/certificates/stargazers)  
   **Modern, lightweight open-source online Certificate Authority**—ACME protocol support, short-lived certificates, YubiKey-backed root (`--kms yubikey:slot-id=9c`), and dev-friendly internal PKI. **Best for**: teams wanting a self-hosted internal CA with ACME automation and optional hardware-backed root—no cloud dependency.
 
-- **[EJBCA Community Edition](https://github.com/Keyfactor/ejbca-ce)** [![GitHub stars](https://img.shields.io/github/stars/Keyfactor/ejbca-ce?style=social&color=white)](https://github.com/Keyfactor/ejbca-ce/stargazers)  
+- **[EJBCA Community Edition](https://github.com/Keyfactor/ejbca-ce)** [![GitHub_Stars](https://img.shields.io/github/stars/Keyfactor/ejbca-ce?style=social&color=white)](https://github.com/Keyfactor/ejbca-ce/stargazers)  
   **Leading open-source enterprise Certificate Authority**—supports complex PKI hierarchies, **SCEP, CMP, EST, and ACME** protocols, and hardware security modules (HSMs). **Best for**: organizations needing a full-featured, production-grade CA with enterprise protocol support—accepting operational ownership.
 
 ## 🤝 How to Contribute
